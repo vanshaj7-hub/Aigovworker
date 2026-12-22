@@ -1,6 +1,6 @@
 // Everything that changes between environments lives here.
 
-export const API_BASE = 'https://ats-backend-test-821100264159.asia-south1.run.app';
+export const API_BASE = 'https://ats-backend-test-155791061271.asia-south1.run.app';
 
 /**
  * The test backend rejects every route except "/" with
@@ -21,7 +21,7 @@ export const AUTH_VALUE = 'ats-secret-api-key';
  *
  * This is the bucket host, not the gs:// URL: gs://<bucket> → <bucket>.
  */
-export const FIREBASE_BUCKET = 'project-331083a5-d3a3-42fa-ab2.firebasestorage.app';
+export const FIREBASE_BUCKET = 'attendance-tracking-nnd.firebasestorage.app';
 
 /**
  * Every image lives in this one folder inside the bucket. The object name inside
